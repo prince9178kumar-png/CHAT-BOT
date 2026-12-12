@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <div class="chat-container">
+<p class="footer-credit">Developed with ❤️ by Prince Kushwaha</p>
+        <h1>AI CHATBOT</h1>
+        <p class="subtitle">Your Personal AI Assistant</p>
+
+        <!-- Chat Messages -->
+        <div id="chat-box" class="chat-box">
+        </div>
+
+        <!-- Bottom Controls -->
+        <div class="bottom-controls">
+
+            <!-- Extra Buttons -->
+            <div class="extra-buttons">
+
+                <button onclick="newChat()">New Chat</button>
+
+                <button onclick="clearChat()">🗑️ Clear Chat</button>
+
+                <button onclick="changeUserName()">Profile</button>
+
+                <button onclick="startVoiceInput()">🎤 Voice</button>
+
+                <button onclick="toggleTheme()">Theme</button>
+
+            </div>
+
+            <!-- Message Input -->
+            <div class="input-area">
+
+                <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off">
+
+                <button id="send-btn" onclick="sendMessage()">
+                    Send
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
