@@ -1,7 +1,4 @@
 
-/* =====================================
-   PURPLE AI CHATBOT - PREMIUM DESIGN
-===================================== */
 
 * {
     margin: 0;
@@ -10,7 +7,7 @@
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* BODY */
+
 
 body {
     min-height: 100vh;
@@ -27,7 +24,7 @@ body {
     color: white;
 }
 
-/* MAIN CONTAINER */
+
 
 .chat-container {
     width: 100%;
@@ -53,7 +50,7 @@ body {
         0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
-/* HEADER */
+
 
 h1 {
     text-align: center;
@@ -82,7 +79,6 @@ p {
     font-size: 14px;
 }
 
-/* CHAT AREA */
 
 .chat-box {
     height: 400px;
@@ -97,8 +93,6 @@ p {
 
     margin-bottom: 18px;
 }
-
-/* BOT MESSAGE */
 
 .bot-message {
     width: fit-content;
@@ -119,8 +113,6 @@ p {
 
     animation: messageIn 0.3s ease;
 }
-
-/* USER MESSAGE */
 
 .user-message {
     width: fit-content;
@@ -143,8 +135,6 @@ p {
     animation: messageIn 0.3s ease;
 }
 
-/* MESSAGE TIME */
-
 .bot-message small,
 .user-message small {
     display: block;
@@ -155,8 +145,6 @@ p {
     margin-top: 7px;
 }
 
-/* COPY BUTTON */
-
 .bot-message button {
     display: block;
     margin-top: 8px;
@@ -166,7 +154,6 @@ p {
     border-radius: 6px;
 }
 
-/* BOTTOM CONTROLS */
 
 .bottom-controls {
     display: flex;
@@ -176,8 +163,6 @@ p {
     width: 100%;
     margin-top: 15px;
 }
-
-/* LEFT SIDE BUTTONS */
 
 .extra-buttons {
     display: flex;
@@ -198,7 +183,6 @@ p {
     font-size: 11px;
 }
 
-/* CLEAR CHAT BUTTON */
 
 .extra-buttons button:nth-child(2) {
     background: linear-gradient(
@@ -212,8 +196,6 @@ p {
     box-shadow: 0 5px 15px rgba(220, 38, 38, 0.4);
 }
 
-/* INPUT AREA */
-
 .input-area {
     display: flex;
     align-items: center;
@@ -223,7 +205,6 @@ p {
     min-width: 0;
 }
 
-/* INPUT BOX */
 
 #user-input {
     flex: 1;
@@ -256,7 +237,6 @@ p {
     color: #9b8bbd;
 }
 
-/* SEND BUTTON */
 
 button {
     padding: 12px 19px;
@@ -297,7 +277,6 @@ button:disabled {
     flex-shrink: 0;
 }
 
-/* SCROLLBAR */
 
 .chat-box::-webkit-scrollbar {
     width: 5px;
@@ -316,14 +295,11 @@ button:disabled {
     background: #17102c;
 }
 
-/* TYPING ANIMATION */
-
 #typing {
     opacity: 0.8;
     animation: typingPulse 1s infinite alternate;
 }
 
-/* ANIMATIONS */
 
 @keyframes glow {
     from {
@@ -359,7 +335,6 @@ button:disabled {
     }
 }
 
-/* LIGHT MODE */
 
 body.light-mode {
     background: linear-gradient(
@@ -384,8 +359,6 @@ body.light-mode #user-input {
     background: white;
     color: #1e1b4b;
 }
-
-/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
 
